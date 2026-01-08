@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="race.css">
+    <title></title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="road">
+        <img class="car1" src="car1.svg" alt="White car">
+      </div>
+      <div class="road">
+          <img  class="car2" src="car2.svg" alt="Black car">
+      </div>
+    </div>
+
+    <div class="info">
+      <p >Твой счет:<span class="score"></span></p>
+      <p>Твоя ставка: <span class="bet"></span></p>
+      <button class="minus">-10</button><button class="plus">+10</button>
+      <p>кто победит?</p>
+      <button onclick="properlyWinner('black')" class="black" >Черная</button>
+      <button onclick="properlyWinner('white')" class="white">Белая</button>
+    </div>
+        <script type="text/javascript" src="race.js">
+
+        </script>
+
+  </body>
+</html>
